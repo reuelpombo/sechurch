@@ -7,7 +7,7 @@
 
 ## 📋 Sobre o Projeto
 
-O **SECHURCH** é uma plataforma integrada desenvolvida para simplificar a administração e fortalecer o engajamento da comunidade em igrejas de pequeno e médio porte. A aplicação centraliza rotinas administrativas, escalas e comunicação em um ambiente mobile-first, intuitivo e acessível.
+O **SECHURCH** é uma plataforma integrada desenvolvida para simplificar a administração e fortalecer o engajamento da comunidade de igrejas de pequeno e médio porte. A aplicação centraliza rotinas administrativas, escalas e comunicação em um ambiente mobile-first, intuitivo e acessível.
 
 ### 🎯 O Problema Resolvido
 * **Gestão Fragmentada:** Substitui informações espalhadas em cadernos, planilhas e grupos de WhatsApp por um banco de dados centralizado.
