@@ -58,10 +58,10 @@ O **SECHURCH** é uma plataforma integrada desenvolvida para simplificar a admin
 
 ## 👥 Autores
 
-Desenvolvido por **Reuel Rickard Lima Pombo** ([@reuelpombo](https://github.com/reuelpombo)), **João Pedro Soares** (`joaopedrosoares.sl@hotmail.com`) e **Silvia Bernardo** (`silbr.ber@gmail.com`) — Projeto Integrador.
+Desenvolvido por **Reuel Rickard Lima Pombo** ([@reuelpombo](https://github.com/reuelpombo)), **João Pedro Soares** ([@dev-joaopedrosoares](joaopedrosoares.sl@hotmail.com)) e **Silvia Bernardo** ([@silvia740](silbr.ber@gmail.com)) — Projeto Integrador.
 
 
-
+([@silvia740](silbr.ber@gmail.com))
 
 
 
