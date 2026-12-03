@@ -48,7 +48,7 @@ O **SECHURCH** é uma plataforma integrada desenvolvida para simplificar a admin
 
 ## 🚀 Tecnologias Utilizadas
 
-* **Front-end:** HTML5, CSS3, TypeScript, React Native , Node.js no Backend
+* **Front-end:** HTML5, CSS3, TypeScript, React Native.
 * **Prototipação UI/UX:** Figma
 * **Banco de Dados:** MySQL *(Relacional Estruturado)*
 
