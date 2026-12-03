@@ -72,3 +72,4 @@ Desenvolvido por **Reuel Rickard Lima Pombo** ([@reuelpombo](https://github.com/
 
 # sechurch 
 Link Apresentação do Canva : https://www.canva.com/design/DAHUzgY1Zmk/3nKcPpzQ20mtfP0ba5WTRA/edit
+Link Apresentação do BRMODELO: https://app.brmodeloweb.com/publicview/6aa5dbf778ccf60cb2422c18
